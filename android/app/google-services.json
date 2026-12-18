@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "46296762053",
+    "project_id": "login-91861",
+    "storage_bucket": "login-91861.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46296762053:android:055e2865230d690f6812ac",
+        "android_client_info": {
+          "package_name": "com.alifmafaza.google_login_0035"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC691ngCXP22Lbls78i7aPeXHUh__P1nfU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
