@@ -12,7 +12,20 @@
           "package_name": "com.alifmafaza.google_login_0035"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "46296762053-dn5dihck9c4rp03b0mjeivk3vh8g4nk3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.alifmafaza.google_login_0035",
+            "certificate_hash": "f8601c975e0c8686f226bbad9ade15cc8d65b4c1"
+          }
+        },
+        {
+          "client_id": "46296762053-8t4hvm3nm8v6k1k2u4u82nc423ktpvkf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyC691ngCXP22Lbls78i7aPeXHUh__P1nfU"
@@ -20,7 +33,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46296762053-8t4hvm3nm8v6k1k2u4u82nc423ktpvkf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

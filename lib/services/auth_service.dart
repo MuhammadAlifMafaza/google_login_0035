@@ -2,7 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 
 class AuthService {
-    final FirebaseAuth _auth = FirebaseAuth.instance;
+  final FirebaseAuth _auth = FirebaseAuth.instance;
 
   // Panggil sekali saat app startup (di main.dart atau initState)
   Future<void> init() async {
@@ -21,7 +21,7 @@ class AuthService {
 
     // Fix 4: accessToken sekarang butuh authorizeScopes() terpisah
     final clientAuth = await googleUser.authorizationClient
-            .authorizeScopes(['email', 'profile']);
+      .authorizeScopes(['email', 'profile']);
 
     final credential = GoogleAuthProvider.credential(
       idToken: idToken,
